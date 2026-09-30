@@ -1,11 +1,11 @@
-baseURL: https://example.org/
+baseURL: https://www.crypt.gen.nz/
 languageCode: en-us
 title: "crypt.gen.nz :: Kerry Thompson"
 
 theme: ["PaperMod"]
 
 author: Kerry Thompson
-copyright: © 2025, lee.so
+# copyright: © 2025, lee.so
 DefaultContentLanguage: en
 enableInlineShortcodes: true
 
@@ -32,7 +32,7 @@ params:
   # instagram: nan.xiaobei
   # avatar: nanxiaobei@gmail.com
   name: Kerry Thompson
-  bio: Discover fresh content
+  bio: Network Architect in Auckland, New Zealand
 
   socialIcons:
     - name: x
@@ -59,7 +59,7 @@ menu:
     - identifier: contact
       name: Contact
       url: /contact/
-      weight: 10
+      weight: 20
 
 taxonomies:
   category: categories
