@@ -1,90 +1,161 @@
-baseURL: https://www.crypt.gen.nz/
-languageCode: en-us
-title: "crypt.gen.nz :: Kerry Thompson"
-
-theme: ["PaperMod"]
-
-author: Kerry Thompson
-# copyright: © 2025, lee.so
+baseurl: http://localhost:1313/
 DefaultContentLanguage: en
-enableInlineShortcodes: true
+title: Crypt.Gen.NZ
 
-enableRobotsTXT: true
-buildDrafts: false
-buildFuture: false
-buildExpired: false
-
-ignoreErrors:
-  - error-remote-getjson
+enableGitInfo: true
+theme: beautifulhugo
 
 pagination:
-  pagerSize: 3
-  theme: hugo-paper
+  pagerSize: 5
+frontmatter:
+  lastmod:
+    - :git
+    - lastmod
+    - date
 
-minify:
-  disableXML: true
-  minifyOutput: true
-
-params:
-  color: linen
-  # twitter: nanxiaobei
-  github: k3
-  # instagram: nan.xiaobei
-  # avatar: nanxiaobei@gmail.com
-  name: Kerry Thompson
-  bio: Network Architect in Auckland, New Zealand
-
-  socialIcons:
-    - name: x
-      url: "https://x.com/"
-    - name: stackoverflow
-      url: "https://stackoverflow.com"
-    - name: github
-      url: "https://github.com/"
-    - name: LinkedIn
-      url: "https://linkedin.com/"
-
-      
-markup:
-  goldmark:
-    renderer:
-      unsafe: true
-
-menu:
-  main:
-    - identifier: about
-      name: About
-      url: /about/
-      weight: 10
-    - identifier: contact
-      name: Contact
-      url: /contact/
-      weight: 20
-
+Services:
+  Disqus: {}
+  googleAnalytics: {}
 taxonomies:
   category: categories
   tag: tags
-  series: series
-  
-privacy:
-  vimeo:
-    disabled: false
-    simple: true
-  x:
-    disabled: false
-    enableDNT: true
-    simple: true
-  instagram:
-    disabled: false
-    simple: true
-  youtube:
-    disabled: false
-    privacyEnhanced: true
-    
-services:
-  instagram:
-    disableInlineCSS: true
-  x:
-    disableInlineCSS: true
+related:
+  includeNewer: true
+  threshold: 80
+  toLower: false
+  indices:
+    - name: tags
+      weight: 100
+    - name: keywords
+      weight: 80
+    - name: date
+      weight: 10
 
+Params:
+  subtitle: Build a beautiful and simple website in minutes
+  mainSections:
+    - post
+    - posts
+  # logo: /img/avatar-icon.png
+  favicon: /img/favicon.ico
+  dateFormat: :date_long
+  commit: false
+  rss: true
+  readingTime: false
+  wordCount: false
+  colorScheme: auto
+  mathRender: server
+  socialShare: false
+  delayDisqus: false
+  showRelatedPosts: false
+  disableFigureOverride: true
+  headerImgStyle: narrow
+  showSource: false
+  # sourceRepo: https://github.com/halogenica/beautifulhugo/blob/master/exampleSite/
+  # Table of contents on pages with headings
+  toc: false
+  search:
+    provider: fuse
+  bigimg:
+    - src: /img/triangle.jpg
+      desc: Triangle
+    - src: /img/sphere.jpg
+      desc: Sphere
+      position: center top
+    - src: /img/hexagon.jpg
+      desc: Hexagon
+  author:
+    name: Kerry Thompson
+    website: www.crypt.gen.nz
+    email: kerry@crypt.gen.nz
+    github: k3/
+    linkedin: in/kerryt
+#    custom:
+#      - href: https://matrix.to/#/@username:example.org
+#        title: Matrix
+#        icon: fas fa-comments
 
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    parser:
+      wrapStandAloneImageWithinParagraph: false
+      attribute:
+        block: true
+    renderer:
+      unsafe: true
+    extensions:
+      strikethrough: false
+      extras:
+        delete:
+          enable: true
+        insert:
+          enable: true
+        mark:
+          enable: true
+        subscript:
+          enable: true
+        superscript:
+          enable: true
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - - \[
+              - \]
+            - - $$
+              - $$
+          inline:
+            - - \(
+              - \)
+  tableOfContents:
+    startLevel: 2
+    endLevel: 4
+    ordered: false
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      weight: 1
+      url: /posts/
+    - identifier: resources
+      name: Resources
+      weight: 2
+      url: /resources/
+    - parent: resources
+      name: Logsurfer
+      url: /logsurfer/
+      weight: 1
+    - parent: resources
+      name: Flying
+      url: /flying/
+      weight: 2
+    - identifier: about
+      name: About
+      weight: 3
+      url: /about/
+    - parent: about
+      name: About the Author
+      weight: 1
+      url: /about/about/
+    - parent: about
+      name: Portfolio
+      url: /about/portfolio/
+      weight: 1
+    - parent: about
+      name: Contact
+      url: /about/contact/
+      weight: 2
+
+outputs:
+  home:
+    - HTML
+#    - RSS
+#    - JSON
+  section:
+    - HTML
+#    - RSS
+  page:
+    - HTML
