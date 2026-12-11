@@ -1,0 +1,30 @@
+/* Crypt.gen.nz custom CSS */
+
+/* Float options for figures */
+@media (min-width: 768px) {
+  figure.float-left {
+    float: left;
+    margin: 0 1.5rem 1rem 0;
+    max-width: 45%;
+  }
+
+  figure.float-right {
+    float: right;
+    margin: 0 0 1rem 1.5rem;
+    max-width: 45%;
+  }
+}
+
+/* Keep the caption constrained to the image width */
+box.float-left figcaption,
+box.float-right figcaption {
+  font-size: 0.9rem;
+  margin-top: 0.4rem;
+}
+
+/* Prevent new headings from wrapping beside the image */
+.blog-post h2,
+.blog-post h3 {
+  clear: both;
+}
+

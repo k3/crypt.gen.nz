@@ -1,6 +1,6 @@
-baseurl: http://localhost:1313/
+baseurl: https://www.crypt.gen.nz/
 DefaultContentLanguage: en
-title: Crypt.Gen.NZ
+title: Crypt.gen.nz
 
 enableGitInfo: true
 theme: beautifulhugo
@@ -32,7 +32,7 @@ related:
       weight: 10
 
 Params:
-  subtitle: Build a beautiful and simple website in minutes
+  subtitle: A website containing nothing useful
   mainSections:
     - post
     - posts
@@ -40,7 +40,7 @@ Params:
   favicon: /img/favicon.ico
   dateFormat: :date_long
   commit: false
-  rss: true
+  rss: false
   readingTime: false
   wordCount: false
   colorScheme: auto
@@ -67,9 +67,9 @@ Params:
   author:
     name: Kerry Thompson
     website: www.crypt.gen.nz
-    email: kerry@crypt.gen.nz
-    github: k3/
-    linkedin: in/kerryt
+    # email: kerry@crypt.gen.nz
+    # github: k3/
+    # linkedin: in/kerryt
 #    custom:
 #      - href: https://matrix.to/#/@username:example.org
 #        title: Matrix
@@ -114,6 +114,9 @@ markup:
     endLevel: 4
     ordered: false
 
+#
+# The top menu
+#
 menu:
   main:
     - identifier: posts
@@ -123,7 +126,7 @@ menu:
     - identifier: resources
       name: Resources
       weight: 2
-      url: /resources/
+      url: /pages/
     - parent: resources
       name: Logsurfer
       url: /logsurfer/
@@ -135,19 +138,19 @@ menu:
     - identifier: about
       name: About
       weight: 3
-      url: /about/
+      url: /pages/about/
     - parent: about
       name: About the Author
       weight: 1
-      url: /about/about/
+      url: /pages/about/about/
     - parent: about
       name: Portfolio
-      url: /about/portfolio/
-      weight: 1
+      url: /pages/about/portfolio/
+      weight: 2
     - parent: about
       name: Contact
-      url: /about/contact/
-      weight: 2
+      url: /pages/about/contact/
+      weight: 3
 
 outputs:
   home:
