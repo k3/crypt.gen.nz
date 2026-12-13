@@ -4,3 +4,24 @@ This fine ontains custom headers, in particular local CSS files which need to be
 
 <link rel="stylesheet" href="{{ "css/custom.css" | absURL }}" />
 
+
+<!--
+    Set homepage heading forts to white (for dark banner images)
+  -->
+<style>
+/* Homepage title */
+.intro-header.big-img .home-heading h1 {
+    color: #FFFFFF !important;
+}
+
+/* Homepage subtitle */
+.intro-header.big-img .home-subheading {
+    color: #C0C0C0 !important;
+}
+
+/* Optional: text shadow for readability */
+.intro-header.big-img .home-heading h1,
+.intro-header.big-img .home-subheading {
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+</style>

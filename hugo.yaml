@@ -57,13 +57,15 @@ Params:
   search:
     provider: fuse
   bigimg:
-    - src: /img/triangle.jpg
-      desc: Triangle
-    - src: /img/sphere.jpg
-      desc: Sphere
-      position: center top
-    - src: /img/hexagon.jpg
-      desc: Hexagon
+    - src: /img/banner-1732847_960_198.jpg
+      desc: CryptBlue
+    #- src: /img/triangle.jpg
+    #  desc: Triangle
+    #- src: /img/sphere.jpg
+    #  desc: Sphere
+    #  position: center top
+    #- src: /img/hexagon.jpg
+    #  desc: Hexagon
   author:
     name: Kerry Thompson
     website: www.crypt.gen.nz
