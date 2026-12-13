@@ -1,6 +1,7 @@
 ---
 date: "2017-07-25T04:16:48+00:00"
 title: Solaris init script for Logsurfer
+summary: An init script to control Logsurfer on Solaris Unix systems
 ---
 
 Here's an example of an init script to start and stop Logsurfer on

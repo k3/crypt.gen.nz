@@ -1,6 +1,7 @@
 ---
 date: "2017-07-25T04:14:51+00:00"
 title: RedHat init script for Logsurfer
+summary: An init script to control Logsurfer on RedHat Linux systems
 ---
 
 Here's an example of an init script to start and stop Logsurfer on

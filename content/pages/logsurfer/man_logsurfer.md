@@ -1,6 +1,8 @@
 ---
 date: "2017-07-25T04:48:08+00:00"
 title: Logsurfer manual page
+type: page
+summary: Online logsurfer(1) man page
 ---
 
 ## logsurfer(1) - Logsurfer v1.8
@@ -11,7 +13,7 @@ logsurfer - process logfiles and perform certain actions
 
 ## SYNOPSIS
 
-logsurfer \[-c configfile\] \[-d dumpfile\] \[-f\] \[-F\] \[-l start\_linenum\] \[-p pidfile\] \[-r start\_regex\] \[-s\] \[-t\] \[-e\] \[filename\]
+`logsurfer [-c configfile] [-d dumpfile] [-f] [-F] [-l start_linenum] [-p pidfile] [-r start_regex] [-s] [-t] [-e] [filename]`
 
 ## DESCRIPTION
 

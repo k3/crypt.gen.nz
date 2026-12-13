@@ -1,6 +1,8 @@
 ---
 date: "2017-07-26T00:54:16+00:00"
 title: Logsurfer Example Configuration for SSH Attacks
+type: page
+summary: Logsurfer configuration example to monitor log messages caused by ssh brute force attacks
 ---
 
 The following rule demonstrates how Logsurfer+ can be used to detect
