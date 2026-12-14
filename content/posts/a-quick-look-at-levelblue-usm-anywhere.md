@@ -1,15 +1,18 @@
 ---
 date: "2017-06-13T05:12:57+00:00"
 summary: |-
-  The company I'm working for is ramping up capability to support [AlienVault USM Anywhere](https://www.alienvault.com/products/usm-anywhere). Here's a few notes from what I've learned about the product.
+  The company I'm working for is ramping up capability to support [LevelBlue USM Anywhere](https://docs.levelblue.com/documentation/usm-anywhere). Here's a few notes from what I've learned about the product.
 
   Alienvault's USM Anywhere is delivered as a VM image that can be deployed under VMware, or in a cloud environment such as Amazon AWS or Microsoft Azure. This VM is referred to as the "sensor".
 
-  In brief, it's a Security Information and Event Manager ( SIEM ). Yes, I know the market is awash with SIEM products ( Splunk, QRadar, etc. ) but Alienvault's offering is well worth looking at. It's also cheaper.
-title: A Quick Look at AlienVault USM Anywhere
+title: A Quick Look at LevelBlue USM Anywhere
 ---
 
-The company I'm working for is ramping up capability to support [AlienVault USM Anywhere](https://www.alienvault.com/products/usm-anywhere). Here's a few notes from what I've learned about the product.
+The company I'm working for is ramping up capability to support [LevelBlue USM Anywhere](https://docs.levelblue.com/documentation/usm-anywhere). Here's a few notes from what I've learned about the product.
+
+{{< callout info "Note" >}}
+14/12/2026: this page is out of date but is still included as a bit of interesting information.
+{{< /callout >}}
 
 Alienvault's USM Anywhere is delivered as a VM image that can be deployed under VMware, or in a cloud environment such as Amazon AWS or Microsoft Azure. This VM is referred to as the "sensor".
 

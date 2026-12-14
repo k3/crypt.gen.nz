@@ -13,7 +13,7 @@ I had an interesting situation in a lab environment the other day. It seems Juni
 
 Here's the layout of the test network:
 
-{{< figure align="aligncenter" width=600 src="/wp-content/uploads/2017/08/Juniper%5Fsimple%5FOSPF%5F1.png" alt="" caption="" >}}
+{{< figure align="aligncenter" width=600 src="Juniper_simple_OSPF_1.png" alt="" caption="" >}}
 
 All pretty simple and straightforward. R1 is the Area 0, or backbone, router. R2 is the ABR, and R3 is in a stub area. R2 will advertise the default route 0.0.0.0/0 into Area 1 which appears on R3:
 
@@ -90,7 +90,7 @@ It turns out that this is a **feature** from Juniper called **_Active Backbone D
 
 In some circumstances, this might be useful. If there is two ABRs into the stub area, and one loses it's connection into the backbone, then you will probably want it to stop advertising it's default route. Something like this:
 
-{{< figure align="aligncenter" width=600 src="/wp-content/uploads/2017/08/Juniper%5Fsimple%5FOSPF%5F2.png" alt="" caption="" >}}
+{{< figure align="aligncenter" width=600 src="Juniper_simple_OSPF_2.png" alt="" caption="" >}}
 
 In this case, backbone detection will be useful - otherwise you'll need to do some other shenanigans to keep everything working if an ABR loses it's backbone connection.
 
