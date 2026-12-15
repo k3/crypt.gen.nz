@@ -1,6 +1,8 @@
 ---
 date: "2017-09-20T01:30:35+00:00"
 summary: I've been using [fail2ban](https://www.fail2ban.org) to protect a number of services from external attacks. The software works well, but what I wanted to do is to have fail2ban update an ACL on a Cisco IOS router rather then the IPtables on the host itself. Here's the code and some tips on setting it up.
+categories:
+  - tech
 tags:
   - cisco
   - security

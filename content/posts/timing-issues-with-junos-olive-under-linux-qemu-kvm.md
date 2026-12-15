@@ -1,8 +1,8 @@
 ---
-categories:
-  - blog
 date: "2018-07-16T09:00:59+00:00"
 summary: I've been fighting a bug with Junos Olive VMs running under KVM on a CentOS server for the last few days. I use Olive images now and then for network labs and to test configurations, and lately they're not running very well at all on my Linux KVM server. Here's a quick post on the problem and how to fix it.
+categories:
+  - tech
 tags:
   - juniper
   - linux

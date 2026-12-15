@@ -1,8 +1,8 @@
 ---
-categories:
-  - blog
 date: "2017-09-08T23:09:49+00:00"
 summary: The Cisco Zone-based firewall was derived from the old "firewall feature set" and allows the administrator to define firewall rules based on _zones_, where each zone may contain one or more logical interfaces. Using Cisco's zone-based firewall isn't as easy as many other solutions (e.g. Juniper SRX, Cisco ASA), and recently I needed to configure one which was to pass both IPv4 and IPv6 services. Here's an example of how it's done.
+categories:
+  - tech
 tags:
   - cisco
   - security

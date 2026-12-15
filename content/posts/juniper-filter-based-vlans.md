@@ -1,6 +1,4 @@
 ---
-categories:
-  - blog
 date: "2017-06-27T03:49:38+00:00"
 summary: |-
   So during my efforts to study for the Juniper JNCIP-Ent ( Enterprise Routing & Switching ) exam, I happened to come across a Juniper switching feature called Filter-based VLANs.
@@ -8,6 +6,8 @@ summary: |-
   In normal VLAN-based switching, a device's assigned VLAN is configured on it's access port and can't be changed no matter what is connected to that port.
 
   Filter-based VLANs work a bit differently - they allow the engineer to map the VLAN based on packet properties.
+categories:
+  - tech
 tags:
   - juniper
   - switching

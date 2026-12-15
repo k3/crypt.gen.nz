@@ -1,0 +1,7 @@
+# Ignore Emacs backup files
+*~
+
+# Hugo generated files
+.hugo_build.lock
+/public/
+/resources/

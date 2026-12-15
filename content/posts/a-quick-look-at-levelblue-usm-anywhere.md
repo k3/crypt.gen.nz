@@ -6,6 +6,10 @@ summary: |-
   Alienvault's USM Anywhere is delivered as a VM image that can be deployed under VMware, or in a cloud environment such as Amazon AWS or Microsoft Azure. This VM is referred to as the "sensor".
 
 title: A Quick Look at LevelBlue USM Anywhere
+categories:
+  - tech
+tags:
+  - security
 ---
 
 The company I'm working for is ramping up capability to support [LevelBlue USM Anywhere](https://docs.levelblue.com/documentation/usm-anywhere). Here's a few notes from what I've learned about the product.

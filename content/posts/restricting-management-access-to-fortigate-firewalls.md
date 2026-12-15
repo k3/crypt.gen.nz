@@ -2,9 +2,10 @@
 date: "2017-08-18T03:25:07+00:00"
 summary: Sometimes it's just unavoidable that you need to do in-band management of firewalls. This is particularly the case if the firewall is hosted externally - such as within AWS. Here's a quick recipe on restricting management access to the Fortigate firewall.
 categories:
-  - blog
+  - tech
 tags:
   - fortigate
+  - firewall
   - security
 title: Restricting Management Access to Fortigate Firewalls
 ---

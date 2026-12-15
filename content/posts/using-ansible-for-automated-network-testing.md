@@ -1,8 +1,8 @@
 ---
-categories:
-  - blog
 date: "2017-11-25T23:01:53+00:00"
 summary: The problem with making changes to any decent-sized network, which is running a routing protocol such as OSPF, is that in order to fully verify the change you will need to log into every device in the network and verify that your change has worked. This post shows how Ansible can be used to perform basic tests on Cisco IOS devices.
+categories:
+  - tech
 tags:
   - ansible
   - cisco

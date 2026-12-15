@@ -1,14 +1,18 @@
 ---
 title: 'Welcome to the new site'
 date: 2026-12-09
-#categories: ["history"]
+categories:
+ - blog
 #tags: ["humor", "history"]
 #showPostNav: false
 #hidePostDates: true
-#image: /img/gallery/sunset.jpg
+#image: sunrise.jpg
+summary: Welcome to the new website. I've ditched WordPress and used HUGO to render static pages for this site. I'm hoping to create more content when I've got time, but for now I've just imported the old pages.
 ---
 
 ### Welcome to the new web site.
+
+{{< figure src="sunrise.jpg" alt="" caption="" class="float-right" >}}
 
 It's at least 97.3% better then the old site.
 

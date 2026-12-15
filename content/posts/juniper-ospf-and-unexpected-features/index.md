@@ -2,7 +2,7 @@
 date: "2017-08-07T23:20:17+00:00"
 summary: I had an interesting situation in a lab environment the other day. It seems Juniper has been tweaking how OSPF works with their routers with some interesting consequences.
 categories:
-  - blog
+  - tech
 tags:
   - juniper
   - ospf
