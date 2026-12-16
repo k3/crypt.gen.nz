@@ -19,25 +19,14 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DART_SASS_VERSION: 1.101.0
-      GO_VERSION: 1.26.4
-      HUGO_VERSION: 0.163.3
-      NODE_VERSION: 24.16.0
-      TZ: Europe/Oslo
+      HUGO_VERSION: 0.171.1
+      TZ: Pacific/Auckland
     steps:
       - name: Checkout
         uses: actions/checkout@v6
         with:
           submodules: recursive
           fetch-depth: 0
-      - name: Setup Go
-        uses: actions/setup-go@v6
-        with:
-          go-version: ${{ env.GO_VERSION }}
-          cache: false
-      - name: Setup Node.js
-        uses: actions/setup-node@v6
-        with:
-          node-version: ${{ env.NODE_VERSION }}
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6
@@ -60,15 +49,7 @@ jobs:
       - name: Verify installations
         run: |
           echo "Dart Sass: $(sass --version)"
-          echo "Go: $(go version)"
           echo "Hugo: $(hugo version)"
-          echo "Node.js: $(node --version)"
-      - name: Install Node.js dependencies
-        run: |
-          if [ -f package-lock.json ]; then
-            echo "Installing Node.js dependencies..."
-            npm ci
-          fi
       - name: Configure Git
         run: |
           git config --global core.quotepath false
