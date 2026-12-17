@@ -68,7 +68,7 @@ Params:
     #  desc: Hexagon
   author:
     name: Kerry Thompson
-    website: www.crypt.gen.nz
+    # website: www.crypt.gen.nz
     # email: webmaster@crypt.gen.nz
     # github: k3/
     # linkedin: in/kerryt

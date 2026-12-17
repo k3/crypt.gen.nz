@@ -3,6 +3,8 @@ title: Portfolio of Recent Works
 type: page
 ---
 
+*Last modified {{< lastmod >}}*
+
 # Current Certifications
 
 - **CISSP** - ISC2 Certified Information Systems Security Professional
