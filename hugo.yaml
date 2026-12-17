@@ -69,7 +69,7 @@ Params:
   author:
     name: Kerry Thompson
     website: www.crypt.gen.nz
-    # email: kerry@crypt.gen.nz
+    # email: webmaster@crypt.gen.nz
     # github: k3/
     # linkedin: in/kerryt
 #    custom:
@@ -149,10 +149,10 @@ menu:
       name: Portfolio
       url: /pages/about/portfolio/
       weight: 2
-    - parent: about
-      name: Contact
-      url: /pages/about/contact/
-      weight: 3
+    #- parent: about
+    #  name: Contact
+    #  url: /pages/about/contact/
+    #  weight: 3
 
 outputs:
   home:
