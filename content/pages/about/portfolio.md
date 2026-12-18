@@ -28,6 +28,23 @@ The following is a list of recent works and projects that I have been involved w
 
 * * *
 
+#### Personal Website Migration
+
+- Migration from Wordpress to Hugo (static rendered) content
+- Git, Github, Github Pages
+
+* * *
+
+#### Campus Network Engineering
+
+- Deployment of Arista switches, replacing Cisco
+- Deployment of Arista WiFi Access Points, replacing Cisco WLC-based access points
+- Fortigate firewall management
+- Fortinet FotiADC & FortiWeb load balancers and application delivery
+- Network troubleshooting
+
+* * *
+
 #### Network Architecture and Team Leadership
 
 - Design to project and customer requirements
